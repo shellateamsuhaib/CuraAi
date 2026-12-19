@@ -17,9 +17,11 @@ import kotlinx.serialization.json.Json
  * JSON backup / restore for conversations, flashcards, MCQ and lab results.
  * The file never contains API keys — only the encrypted vault holds those.
  */
+private const val CURA_BACKUP_SCHEMA = 1
+
 @Serializable
 data class CuraBackup(
-    val schema: Int = BACKUP_SCHEMA,
+    val schema: Int = CURA_BACKUP_SCHEMA,
     val app: String = "Cura",
     val exportedAt: Long,
     val chats: List<ChatEntity> = emptyList(),
@@ -31,6 +33,7 @@ data class CuraBackup(
 )
 
 class BackupRepository(
+    private val context: android.content.Context,
     private val chatDao: ChatDao,
     private val flashcardDao: FlashcardDao,
     private val mcqDao: McqDao,
@@ -81,8 +84,22 @@ class BackupRepository(
             backup.labResults.size + backup.interactions.size
     }
 
+    /** Writes the encoded backup to a user-picked SAF destination. */
+    fun writeTo(uri: android.net.Uri, json: String) {
+        val stream = context.contentResolver.openOutputStream(uri)
+            ?: throw IllegalStateException("cannot_open_output")
+        stream.use { out -> out.write(json.toByteArray(Charsets.UTF_8)) }
+    }
+
+    /** Reads a backup JSON from a user-picked SAF source. */
+    fun readFrom(uri: android.net.Uri): String {
+        val stream = context.contentResolver.openInputStream(uri)
+            ?: throw IllegalStateException("cannot_open_input")
+        return stream.use { it.readBytes().toString(Charsets.UTF_8) }
+    }
+
     companion object {
-        const val BACKUP_SCHEMA = 1
+        const val BACKUP_SCHEMA = CURA_BACKUP_SCHEMA
         const val MIME = "application/json"
     }
 }

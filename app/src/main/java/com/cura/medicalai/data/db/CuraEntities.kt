@@ -61,6 +61,7 @@ data class FlashcardEntity(
     val answer: String,
     val reference: String = "",
     val box: Int = 1,
+    val lastGrade: Int = 0,
     val dueAt: Long,
     val createdAt: Long,
 )
@@ -73,10 +74,13 @@ data class McqEntity(
     val question: String,
     val optionsJson: String,
     val correctIndex: Int,
+    val selectedIndex: Int = -1,
     val explanation: String = "",
     val reference: String = "",
     val createdAt: Long,
-)
+) {
+    val answered: Boolean get() = selectedIndex >= 0
+}
 
 /** Stored lab / imaging / prescription analysis (structured JSON + raw text). */
 @Entity(tableName = "lab_results")

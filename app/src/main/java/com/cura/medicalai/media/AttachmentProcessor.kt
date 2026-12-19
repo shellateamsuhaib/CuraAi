@@ -26,7 +26,7 @@ class AttachmentProcessor(private val context: Context) {
         context.contentResolver.openInputStream(uri)?.use { stream ->
             val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
             BitmapFactory.decodeStream(stream, null, bounds)
-            val sample = sampleSize(maxOf(bounds.outWidth, bounds.outHeight), maxDim)
+            val sample = sampleSize(bounds.outWidth, bounds.outHeight, maxDim)
             val opts = BitmapFactory.Options().apply { inSampleSize = sample }
             val decoded = context.contentResolver.openInputStream(uri)?.use {
                 BitmapFactory.decodeStream(it, null, opts)

@@ -1,6 +1,7 @@
 package com.cura.medicalai.live
 
 import com.cura.medicalai.ai.CuraAiRouter
+import com.cura.medicalai.ai.LiveCallState
 import com.cura.medicalai.ai.SystemPromptFactory
 import com.cura.medicalai.core.CuraLog
 import com.cura.medicalai.core.SecureKeyStore
@@ -92,7 +93,7 @@ class CuraLiveCallEngine(
         setState(LiveCallState.CONNECTING)
 
         val request = Request.Builder().url(url).build()
-        webSocket = http.newCall(request).newWebSocket(
+        webSocket = http.newWebSocket(
             request,
             object : WebSocketListener() {
                 override fun onOpen(webSocket: WebSocket, response: Response) {

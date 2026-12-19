@@ -179,10 +179,10 @@ data class OpenFdaLabel(
     val updated_time: String? = null,
     val openfda: OpenFdaNames? = null,
     val drug_interactions: List<String> = emptyList(),
-    val warnings: List<String> = emptyList,
-    val boxed_warning: List<String> = emptyList,
-    val indications_and_usage: List<String> = emptyList,
-    val dosage_and_administration: List<String> = emptyList,
+    val warnings: List<String> = emptyList(),
+    val boxed_warning: List<String> = emptyList(),
+    val indications_and_usage: List<String> = emptyList(),
+    val dosage_and_administration: List<String> = emptyList(),
 )
 
 @Serializable

@@ -110,6 +110,63 @@ class CuraPreferences(context: Context) {
         get() = _pdfOcrMaxPages.value
         set(value) = _pdfOcrMaxPages.put(value)
 
+    // ---------- Engine preferences ----------
+    private val _defaultProvider = strState(KEY_DEFAULT_PROVIDER, "gemini")
+    var defaultProvider: String
+        get() = _defaultProvider.value
+        set(value) = _defaultProvider.put(value)
+
+    private val _strictRagOnly = boolState(KEY_STRICT_RAG_ONLY, false)
+    var strictRagOnly: Boolean
+        get() = _strictRagOnly.value
+        set(value) = _strictRagOnly.put(value)
+
+    private val _visionOcrFallback = boolState(KEY_VISION_OCR_FALLBACK, true)
+    var visionOcrFallback: Boolean
+        get() = _visionOcrFallback.value
+        set(value) = _visionOcrFallback.put(value)
+
+    private val _studyLevel = intState(KEY_STUDY_LEVEL, 2)
+    var studyLevel: Int
+        get() = _studyLevel.value
+        set(value) = _studyLevel.put(value)
+
+    private val _clinicalRole = strState(KEY_CLINICAL_ROLE, "طبيب")
+    var clinicalRole: String
+        get() = _clinicalRole.value
+        set(value) = _clinicalRole.put(value)
+
+    private val _ttsSpeed = floatState(KEY_TTS_SPEED, 1.0f)
+    var ttsSpeed: Float
+        get() = _ttsSpeed.value
+        set(value) = _ttsSpeed.put(value)
+
+    private val _ttsPitch = floatState(KEY_TTS_PITCH, 1.0f)
+    var ttsPitch: Float
+        get() = _ttsPitch.value
+        set(value) = _ttsPitch.put(value)
+
+    // ---------- Study tools ----------
+    private val _examModeFlashcards = boolState(KEY_EXAM_FLASHCARDS, false)
+    var examModeFlashcards: Boolean
+        get() = _examModeFlashcards.value
+        set(value) = _examModeFlashcards.put(value)
+
+    private val _examModeMcqs = boolState(KEY_EXAM_MCQS, false)
+    var examModeMcqs: Boolean
+        get() = _examModeMcqs.value
+        set(value) = _examModeMcqs.put(value)
+
+    private val _streakDay = strState(KEY_STREAK_DAY, "")
+    var streakDay: String
+        get() = _streakDay.value
+        set(value) = _streakDay.put(value)
+
+    private val _streakCount = intState(KEY_STREAK_COUNT, 0)
+    var streakCount: Int
+        get() = _streakCount.value
+        set(value) = _streakCount.put(value)
+
     private fun boolState(key: String, default: Boolean): BooleanState =
         BooleanState(sp, key, default)
 
@@ -118,6 +175,9 @@ class CuraPreferences(context: Context) {
 
     private fun intState(key: String, default: Int): IntState =
         IntState(sp, key, default)
+
+    private fun floatState(key: String, default: Float): FloatState =
+        FloatState(sp, key, default)
 
     /** Removes every non-sensitive preference (used by "مسح سريع للبيانات"). */
     fun clearAll() {
@@ -154,6 +214,17 @@ class CuraPreferences(context: Context) {
         private const val KEY_QUOTA_GROQ = "quota_groq_today"
         private const val KEY_QUOTA_OPENROUTER = "quota_openrouter_today"
         private const val KEY_PDF_OCR_MAX_PAGES = "pdf_ocr_max_pages"
+        private const val KEY_DEFAULT_PROVIDER = "default_provider"
+        private const val KEY_STRICT_RAG_ONLY = "strict_rag_only"
+        private const val KEY_VISION_OCR_FALLBACK = "vision_ocr_fallback"
+        private const val KEY_STUDY_LEVEL = "study_level"
+        private const val KEY_CLINICAL_ROLE = "clinical_role"
+        private const val KEY_TTS_SPEED = "tts_speed"
+        private const val KEY_TTS_PITCH = "tts_pitch"
+        private const val KEY_EXAM_FLASHCARDS = "exam_mode_flashcards"
+        private const val KEY_EXAM_MCQS = "exam_mode_mcqs"
+        private const val KEY_STREAK_DAY = "streak_day"
+        private const val KEY_STREAK_COUNT = "streak_count"
     }
 }
 
@@ -182,5 +253,14 @@ internal class IntState(private val sp: SharedPreferences, private val key: Stri
     fun put(v: Int) {
         state.value = v
         sp.edit().putInt(key, v).apply()
+    }
+}
+
+internal class FloatState(private val sp: SharedPreferences, private val key: String, def: Float) {
+    private val state: MutableState<Float> = mutableStateOf(sp.getFloat(key, def))
+    val value: Float get() = state.value
+    fun put(v: Float) {
+        state.value = v
+        sp.edit().putFloat(key, v).apply()
     }
 }

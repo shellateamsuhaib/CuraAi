@@ -65,6 +65,9 @@ interface FlashcardDao {
     @Query("UPDATE flashcards SET box = :box, dueAt = :dueAt WHERE id = :id")
     suspend fun schedule(id: String, box: Int, dueAt: Long)
 
+    @Query("UPDATE flashcards SET lastGrade = :grade WHERE id = :id")
+    suspend fun recordGrade(id: String, grade: Int)
+
     @Query("DELETE FROM flashcards WHERE id = :id")
     suspend fun delete(id: String)
 
@@ -85,6 +88,9 @@ interface McqDao {
 
     @Query("SELECT * FROM mcq_cards ORDER BY createdAt DESC")
     suspend fun getAll(): List<McqEntity>
+
+    @Query("UPDATE mcq_cards SET selectedIndex = :selectedIndex WHERE id = :id")
+    suspend fun recordAnswer(id: String, selectedIndex: Int)
 
     @Query("DELETE FROM mcq_cards WHERE id = :id")
     suspend fun delete(id: String)

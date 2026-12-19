@@ -214,6 +214,6 @@ class AlternateVoiceMode(
 
     companion object {
         const val SILENCE_CUT_MS = 900L
-        const val MIN_SEGMENT_BYTES = LiveAudioIO.FRAME_BYTES * 25 // ≥1 s
+        val MIN_SEGMENT_BYTES: Int = LiveAudioIO.FRAME_BYTES * 25 // ≥1 s
     }
 }

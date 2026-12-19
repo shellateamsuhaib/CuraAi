@@ -44,4 +44,7 @@ object CuraColors {
     // Call orb
     val OrbInner = Color(0xFF34D399)
     val OrbOuter = Color(0xFF0EA5E9)
+
+    /** Streaks, due cards and study highlights. */
+    val Gold = Color(0xFFFBBF24)
 }

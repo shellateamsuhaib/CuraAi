@@ -173,7 +173,7 @@ class PdfExporter(private val context: Context) {
     }
 
     private fun pageInfo(number: Int = 1): PdfDocument.PageInfo =
-        PdfDocument.PageInfo(pageWidth, pageHeight, number)
+        PdfDocument.PageInfo.Builder(pageWidth, pageHeight, number).create()
 
     private fun layout(text: String, paint: TextPaint, width: Int): StaticLayout =
         StaticLayout.Builder.obtain(text, 0, text.length, paint, width)
