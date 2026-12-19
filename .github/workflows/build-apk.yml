@@ -100,5 +100,38 @@ jobs:
       - name: Run Android Lint (debug)
         shell: bash
         run: |
-          set -euo pipefail
-          ./gradlew lintDebug --no-daemon
+          set +e
+          set -uo pipefail
+          ./gradlew lintDebug --no-daemon --stacktrace 2>&1 | tee gradle-lint.log
+          status=${PIPESTATUS[0]}
+          if [[ $status -ne 0 ]]; then
+            if [[ -f app/build/reports/lint-results-debug.xml ]]; then
+              python3 - <<'PYX'
+          import xml.etree.ElementTree as ET
+          try:
+              tree = ET.parse("app/build/reports/lint-results-debug.xml")
+              count = 0
+              for issue in tree.getroot().findall("issue"):
+                  if issue.get("severity") in ("Error", "Fatal"):
+                      count += 1
+                      msg = (issue.get("message") or "").replace("\n", " ")[:300]
+                      loc = issue.find("location")
+                      file = loc.get("file", "?") if loc is not None else "?"
+                      line = loc.get("line", "") if loc is not None else ""
+                      print(f"::error::LINT {issue.get('id')}: {file}:{line} {msg}")
+                      if count >= 60:
+                          break
+              print(f"lint errors/fatal: {count}")
+          except Exception as e:
+              print(f"lint xml parse failed: {e}")
+          PYX
+            fi
+            grep -E "(^e: |FAILURE:|What went wrong|Caused by:|Lint found)" gradle-lint.log | head -n 60 | sed "s/^/::error::/" || true
+            tail -n 500 gradle-lint.log > ci-last-lint-log.txt
+            git config user.name "cura-ci"
+            git config user.email "cura-ci@users.noreply.github.com"
+            git add -f ci-last-lint-log.txt
+            git commit -m "ci: capture failing lint log" || true
+            git push || true
+            exit $status
+          fi
