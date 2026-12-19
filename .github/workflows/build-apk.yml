@@ -38,8 +38,19 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          yes | sdkmanager --licenses >/dev/null 2>&1 || true
-          sdkmanager "platform-tools" "platforms;android-35" "build-tools;35.0.0"
+          SDK_ROOT="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}}"
+          SDKMANAGER="$(find "$SDK_ROOT" -name sdkmanager -type f 2>/dev/null | head -n 1 || true)"
+          if [[ -z "$SDKMANAGER" ]]; then
+            SDKMANAGER="$(command -v sdkmanager || true)"
+          fi
+          echo "sdkmanager: ${SDKMANAGER:-not found (using preinstalled SDK)}"
+          if [[ -n "$SDKMANAGER" ]]; then
+            yes | "$SDKMANAGER" --licenses >/dev/null 2>&1 || true
+            "$SDKMANAGER" --install "platform-tools" "platforms;android-35" "build-tools;35.0.0" || true
+          fi
+          echo "ANDROID_HOME=$ANDROID_HOME"
+          ls -la "${ANDROID_HOME:-/nonexistent}" || true
+          ls -la "${ANDROID_HOME:-/nonexistent}/platforms" || true
 
       - name: Build with Gradle (assembleDebug)
         shell: bash
