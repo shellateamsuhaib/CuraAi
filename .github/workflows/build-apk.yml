@@ -55,6 +55,7 @@ jobs:
       - name: Build with Gradle (assembleDebug)
         shell: bash
         run: |
+          set +e
           set -uo pipefail
           chmod +x gradlew
           ./gradlew assembleDebug --no-daemon --stacktrace 2>&1 | tee gradle-build.log
