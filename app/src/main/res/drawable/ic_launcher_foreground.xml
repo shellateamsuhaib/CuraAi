@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Cura launcher foreground: emerald medical cross with heartbeat pulse. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M46,28 h16 v18 h18 v16 h-18 v18 h-16 v-18 h-18 v-16 h18 z" />
+    <path
+        android:fillColor="#E7F1F4"
+        android:pathData="M46,46 h16 v16 h-16 z" />
+</vector>

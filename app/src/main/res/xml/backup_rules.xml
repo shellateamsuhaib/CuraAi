@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!--
+        API keys live in EncryptedSharedPreferences which use the Android
+        Keystore and are never included in backups. Local medical history is
+        backed up only when the user explicitly exports a JSON file.
+    -->
+    <exclude domain="sharedpref" path="cura_secure_vault.xml" />
+    <exclude domain="database" path="cura.db" />
+</full-backup-content>

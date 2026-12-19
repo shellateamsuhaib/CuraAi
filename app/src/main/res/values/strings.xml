@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cura</string>
+    <string name="app_tagline">مساعدك الطبي الذكي المرجعي</string>
+
+    <!-- Common -->
+    <string name="continue_label">متابعة</string>
+    <string name="back_label">رجوع</string>
+    <string name="cancel_label">إلغاء</string>
+    <string name="save_label">حفظ</string>
+    <string name="close_label">إغلاق</string>
+    <string name="retry_label">إعادة المحاولة</string>
+    <string name="copy_label">نسخ</string>
+    <string name="share_label">مشاركة</string>
+    <string name="send_label">إرسال</string>
+    <string name="delete_label">حذف</string>
+    <string name="loading_label">جارٍ التحميل…</string>
+
+    <!-- Navigation -->
+    <string name="nav_chat">المحادثة</string>
+    <string name="nav_lab">التحاليل</string>
+    <string name="nav_library">المكتبة</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="nav_call">مكالمة حية</string>
+</resources>

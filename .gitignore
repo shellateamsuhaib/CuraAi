@@ -1,0 +1,72 @@
+# Built application files
+*.apk
+*.aab
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+release/
+
+# Gradle files
+.gradle/
+build/
+app/build/
+**/build/
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Signing configuration
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+
+# IDE / Editor
+.idea/
+*.iml
+.vscode/
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Log files (no PHI / no keys may be committed)
+*.log
+logs/
+
+# API keys and secrets — never commit
+.env
+.env.*
+*.key
+*secrets*
+!cloud_phase1/cura_api_contract.md
+
+# Google Drive / Colab scratch
+*.zip
+!gradle/wrapper/gradle-wrapper.jar
+
+# NDK
+obj/
+.externalNativeBuild/
+.cxx/
+
+# Kotlin
+.kotlin/
+
+# Captures
+captures/

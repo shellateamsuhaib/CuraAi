@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Cura medical palette — dark (default) -->
+    <color name="cura_background">#0B1215</color>
+    <color name="cura_surface">#121E24</color>
+    <color name="cura_emerald">#10B981</color>
+    <color name="cura_sky">#0EA5E9</color>
+    <color name="cura_on_background">#E7F1F4</color>
+    <color name="cura_icon_background">#0B1215</color>
+    <color name="cura_status_bar">#0B1215</color>
+    <color name="cura_navigation_bar">#0B1215</color>
+</resources>

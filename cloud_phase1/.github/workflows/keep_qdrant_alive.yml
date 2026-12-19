@@ -1,0 +1,98 @@
+name: Cura - Qdrant Health Check
+
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: cura-qdrant-health-check
+  cancel-in-progress: false
+
+jobs:
+  health-check:
+    name: Check Cura Qdrant Collection
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Determine five-day schedule
+        id: schedule
+        shell: bash
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          set -euo pipefail
+          if [[ "$EVENT_NAME" == "workflow_dispatch" ]]; then
+            echo "run_check=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          epoch_days=$(( $(date -u +%s) / 86400 ))
+          if (( epoch_days % 5 == 0 )); then
+            echo "run_check=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run_check=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Validate Qdrant secrets
+        if: steps.schedule.outputs.run_check == 'true'
+        shell: bash
+        env:
+          QDRANT_URL: ${{ secrets.QDRANT_URL }}
+          QDRANT_API_KEY: ${{ secrets.QDRANT_API_KEY }}
+        run: |
+          set -euo pipefail
+          if [[ -z "$QDRANT_URL" || -z "$QDRANT_API_KEY" ]]; then
+            echo "::error::Missing Qdrant secrets."
+            exit 1
+          fi
+          if [[ "$QDRANT_URL" != https://* ]]; then
+            echo "::error::QDRANT_URL must use HTTPS."
+            exit 1
+          fi
+
+      - name: Request Cura collection health
+        if: steps.schedule.outputs.run_check == 'true'
+        shell: bash
+        env:
+          QDRANT_URL: ${{ secrets.QDRANT_URL }}
+          QDRANT_API_KEY: ${{ secrets.QDRANT_API_KEY }}
+        run: |
+          set -euo pipefail
+          endpoint="${QDRANT_URL%/}/collections/cura_medical_refs"
+          response_file="$(mktemp)"
+          trap 'rm -f "$response_file"' EXIT
+
+          http_code="$(
+            curl --silent --show-error --proto '=https' \
+              --connect-timeout 10 --max-time 30 \
+              --retry 3 --retry-delay 10 --retry-all-errors \
+              --header "api-key: ${QDRANT_API_KEY}" \
+              --header "Accept: application/json" \
+              --output "$response_file" \
+              --write-out "%{http_code}" \
+              "$endpoint"
+          )"
+
+          if [[ "$http_code" != "200" ]]; then
+            echo "::error::Qdrant returned HTTP ${http_code}."
+            exit 1
+          fi
+
+          if ! jq -e '.status == "ok" and (.result | type == "object")' "$response_file" > /dev/null; then
+            echo "::error::Unexpected Qdrant response."
+            exit 1
+          fi
+
+          collection_status="$(jq -r '.result.status // "unknown"' "$response_file")"
+          points_count="$(jq -r '.result.points_count // 0' "$response_file")"
+
+          echo "Cura Qdrant health check succeeded."
+          echo "Collection status: ${collection_status} | Points: ${points_count}"
+
+          if [[ "$collection_status" == "red" ]]; then
+            echo "::error::The Qdrant collection reports red status."
+            exit 1
+          fi
