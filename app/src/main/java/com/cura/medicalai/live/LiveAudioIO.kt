@@ -1,5 +1,7 @@
 package com.cura.medicalai.live
 
+import android.annotation.SuppressLint
+
 import android.media.AudioFormat
 import android.media.AudioRecord
 import android.media.AudioTrack
@@ -37,6 +39,8 @@ class LiveAudioIO {
     // ------------------------------------------------------------------
     // Microphone
     // ------------------------------------------------------------------
+    // RECORD_AUDIO is requested at runtime before any capture starts.
+    @SuppressLint("MissingPermission")
     fun startRecording(onFrame: (MicFrame) -> Unit): Boolean {
         if (recording) return true
         val minBuffer = AudioRecord.getMinBufferSize(

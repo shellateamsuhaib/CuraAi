@@ -1,5 +1,7 @@
 package com.cura.medicalai.media
 
+import android.annotation.SuppressLint
+
 import android.content.Context
 import android.media.MediaRecorder
 import android.os.Build
@@ -16,6 +18,8 @@ class VoiceRecorder(private val context: Context) {
 
     val isRecording: Boolean get() = recorder != null
 
+    // RECORD_AUDIO is requested at runtime before recording starts.
+    @SuppressLint("MissingPermission")
     @Throws(Exception::class)
     fun start(): File {
         stop()

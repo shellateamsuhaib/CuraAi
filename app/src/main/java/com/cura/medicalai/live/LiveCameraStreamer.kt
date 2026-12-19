@@ -1,5 +1,7 @@
 package com.cura.medicalai.live
 
+import android.annotation.SuppressLint
+
 import android.content.Context
 import android.graphics.Bitmap
 import android.graphics.Matrix
@@ -39,6 +41,8 @@ class LiveCameraStreamer(
     @Volatile
     private var active = false
 
+    // CAMERA permission is requested at runtime before the stream starts.
+    @SuppressLint("MissingPermission")
     fun start(previewView: PreviewView) {
         if (active) return
         active = true
