@@ -29,6 +29,7 @@ import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Switch
@@ -707,7 +708,7 @@ private fun McqTab(
                         }
                     }.getOrDefault(emptyList())
                 }
-                val number = (mcqs.indexOfFirst { it.id == current.id } + 1).coerceAtLeast(1)
+                val number = (questions.indexOfFirst { it.id == current.id } + 1).coerceAtLeast(1)
                 Card(
                     colors = CardDefaults.cardColors(
                         containerColor = MaterialTheme.colorScheme.surfaceContainerHigh,
@@ -893,9 +894,15 @@ private fun CalculatorsTab(
                     }
 
                     CalculatorType.GCS -> {
-                        NumberField("الاستجابة البصرية (1-4)", input.gcsEye) { onInputChange(input.copy(gcsEye = it)) }
-                        NumberField("الاستجابة اللفظية (1-5)", input.gcsVerbal) { onInputChange(input.copy(gcsVerbal = it)) }
-                        NumberField("الاستجابة الحركية (1-6)", input.gcsMotor) { onInputChange(input.copy(gcsMotor = it)) }
+                        NumberField("الاستجابة البصرية (1-4)", input.gcsEye.toDouble()) {
+                            onInputChange(input.copy(gcsEye = it.toInt().coerceIn(1, 4)))
+                        }
+                        NumberField("الاستجابة اللفظية (1-5)", input.gcsVerbal.toDouble()) {
+                            onInputChange(input.copy(gcsVerbal = it.toInt().coerceIn(1, 5)))
+                        }
+                        NumberField("الاستجابة الحركية (1-6)", input.gcsMotor.toDouble()) {
+                            onInputChange(input.copy(gcsMotor = it.toInt().coerceIn(1, 6)))
+                        }
                     }
 
                     CalculatorType.WELLS -> {

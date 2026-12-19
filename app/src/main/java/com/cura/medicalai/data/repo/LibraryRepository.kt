@@ -8,6 +8,7 @@ import com.cura.medicalai.data.db.LabResultEntity
 import com.cura.medicalai.data.db.McqDao
 import com.cura.medicalai.data.db.McqEntity
 import kotlinx.coroutines.flow.Flow
+import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.JsonArray
 import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.JsonPrimitive
@@ -127,9 +128,9 @@ class LibraryRepository(
             cards.map { raw ->
                 FlashcardEntity(
                     id = java.util.UUID.randomUUID().toString(),
-                    question = raw["q"].orEmpty().ifBlank { raw["question"].orEmpty() },
-                    answer = raw["a"].orEmpty().ifBlank { raw["answer"].orEmpty() },
-                    reference = raw["ref"].orEmpty().ifBlank { raw["reference"].orEmpty() },
+                    question = (raw["q"] as? String ?: "").ifBlank { raw["question"] as? String ?: "" },
+                    answer = (raw["a"] as? String ?: "").ifBlank { raw["answer"] as? String ?: "" },
+                    reference = (raw["ref"] as? String ?: "").ifBlank { raw["reference"] as? String ?: "" },
                     box = 1,
                     dueAt = System.currentTimeMillis(),
                     createdAt = System.currentTimeMillis(),
@@ -175,15 +176,15 @@ class LibraryRepository(
                     else -> emptyList()
                 }
                 val correct = raw["correct"]?.toString()?.toIntOrNull() ?: -1
-                val question = raw["q"].orEmpty()
+                val question = raw["q"] as? String ?: ""
                 if (question.isBlank() || options.size < 2 || correct !in options.indices) null
                 else McqEntity(
                     id = java.util.UUID.randomUUID().toString(),
                     question = question,
                     optionsJson = kotlinx.serialization.json.Json.encodeToString(options),
                     correctIndex = correct,
-                    explanation = raw["exp"].orEmpty(),
-                    reference = raw["ref"].orEmpty(),
+                    explanation = raw["exp"] as? String ?: "",
+                    reference = raw["ref"] as? String ?: "",
                     createdAt = now,
                 )
             },
