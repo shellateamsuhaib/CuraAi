@@ -1,191 +1,82 @@
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/chat/ChatViewModel.kt:333:27 Unresolved reference 'RetrievedPassage'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/chat/ChatViewModel.kt:375:53 Unresolved reference 'drugA'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/chat/ChatViewModel.kt:375:87 Unresolved reference 'drugB'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/chat/ChatViewModel.kt:376:29 Unresolved reference 'hasAnyMatch'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/chat/ChatViewModel.kt:377:49 Unresolved reference 'drugA'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/chat/ChatViewModel.kt:377:68 Unresolved reference 'drugB'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/chat/ChatViewModel.kt:377:86 Unresolved reference 'forwardMatches'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/chat/ChatViewModel.kt:378:29 Unresolved reference 'forwardMatches'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/chat/ChatViewModel.kt:378:52 Overload resolution ambiguity between candidates:
-fun <T> Iterable<T>.forEach(action: (T) -> Unit): Unit
-fun <K, V> Map<out K, V>.forEach(action: (Map.Entry<K, V>) -> Unit): Unit
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/chat/ChatViewModel.kt:378:128 Unresolved reference 'it'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/chat/ChatViewModel.kt:379:49 Unresolved reference 'drugB'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/chat/ChatViewModel.kt:379:68 Unresolved reference 'drugA'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/chat/ChatViewModel.kt:379:86 Unresolved reference 'backwardMatches'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/chat/ChatViewModel.kt:380:29 Unresolved reference 'backwardMatches'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/chat/ChatViewModel.kt:380:53 Overload resolution ambiguity between candidates:
-fun <T> Iterable<T>.forEach(action: (T) -> Unit): Unit
-fun <K, V> Map<out K, V>.forEach(action: (Map.Entry<K, V>) -> Unit): Unit
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/chat/ChatViewModel.kt:380:129 Unresolved reference 'it'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/chat/ChatViewModel.kt:475:56 Unresolved reference 'RetrievedPassage'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/chat/ChatViewModel.kt:482:16 Return type mismatch: expected 'kotlin.collections.List<com.cura.medicalai.data.repo.Citation>', actual 'kotlin.sequences.Sequence<com.cura.medicalai.data.repo.Citation>'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/chat/ChatViewModel.kt:483:36 None of the following candidates is applicable:
-fun <T> Iterable<T>.firstOrNull(): T?
-fun <T> Iterable<T>.firstOrNull(predicate: (T) -> Boolean): T?
-fun <T> List<T>.firstOrNull(): T?
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/chat/ChatViewModel.kt:484:17 Unresolved reference 'it'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/chat/ChatViewModel.kt:484:56 Unresolved reference 'it'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/chat/ChatViewModel.kt:489:38 Unresolved reference 'payload'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/chat/ChatViewModel.kt:490:39 Unresolved reference 'payload'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/chat/ChatViewModel.kt:491:34 Unresolved reference 'score'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/chat/ChatViewModel.kt:508:36 None of the following candidates is applicable:
-fun <T> Iterable<T>.firstOrNull(): T?
-fun <T> Iterable<T>.firstOrNull(predicate: (T) -> Boolean): T?
-fun <T> List<T>.firstOrNull(): T?
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/chat/ChatViewModel.kt:509:13 Unresolved reference 'it'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/chat/ChatViewModel.kt:509:59 Unresolved reference 'it'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/chat/ChatViewModel.kt:511:69 Unresolved reference 'payload'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/lab/LabRxAnalyzerScreen.kt:411:36 Unresolved reference 'hasAnyMatch'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/lab/LabRxAnalyzerScreen.kt:421:43 Unresolved reference 'drugA'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/lab/LabRxAnalyzerScreen.kt:421:64 Unresolved reference 'drugB'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/lab/LabRxAnalyzerScreen.kt:428:33 Unresolved reference 'noEvidenceFound'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/lab/LabRxAnalyzerScreen.kt:449:37 Unresolved reference 'forwardMatches'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/lab/LabRxAnalyzerScreen.kt:451:57 Unresolved reference 'drugA'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/lab/LabRxAnalyzerScreen.kt:451:76 Unresolved reference 'drugB'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/lab/LabRxAnalyzerScreen.kt:455:37 Unresolved reference 'forwardMatches'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/lab/LabRxAnalyzerScreen.kt:455:60 Overload resolution ambiguity between candidates:
-fun <T> Iterable<T>.forEach(action: (T) -> Unit): Unit
-fun <K, V> Map<out K, V>.forEach(action: (Map.Entry<K, V>) -> Unit): Unit
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/lab/LabRxAnalyzerScreen.kt:455:70 Cannot infer type for this parameter. Please specify it explicitly.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/lab/LabRxAnalyzerScreen.kt:456:33 @Composable invocations can only happen from the context of a @Composable function
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/lab/LabRxAnalyzerScreen.kt:458:59 @Composable invocations can only happen from the context of a @Composable function
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/lab/LabRxAnalyzerScreen.kt:459:59 @Composable invocations can only happen from the context of a @Composable function
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/lab/LabRxAnalyzerScreen.kt:463:37 Unresolved reference 'backwardMatches'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/lab/LabRxAnalyzerScreen.kt:466:57 Unresolved reference 'drugB'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/lab/LabRxAnalyzerScreen.kt:466:76 Unresolved reference 'drugA'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/lab/LabRxAnalyzerScreen.kt:470:37 Unresolved reference 'backwardMatches'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/lab/LabRxAnalyzerScreen.kt:470:61 Overload resolution ambiguity between candidates:
-fun <T> Iterable<T>.forEach(action: (T) -> Unit): Unit
-fun <K, V> Map<out K, V>.forEach(action: (Map.Entry<K, V>) -> Unit): Unit
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/lab/LabRxAnalyzerScreen.kt:470:71 Cannot infer type for this parameter. Please specify it explicitly.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/lab/LabRxAnalyzerScreen.kt:471:33 @Composable invocations can only happen from the context of a @Composable function
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/lab/LabRxAnalyzerScreen.kt:473:59 @Composable invocations can only happen from the context of a @Composable function
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/lab/LabRxAnalyzerScreen.kt:474:59 @Composable invocations can only happen from the context of a @Composable function
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/lab/LabRxAnalyzerScreen.kt:552:51 Unresolved reference 'drugA'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/lab/LabRxAnalyzerScreen.kt:552:73 Unresolved reference 'drugB'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/lab/LabRxAnalyzerScreen.kt:557:47 Unresolved reference 'noEvidenceFound'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/lab/LabViewModel.kt:14:31 Unresolved reference 'DrugInteractionOutcome'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/lab/LabViewModel.kt:62:18 Unresolved reference 'DrugInteractionOutcome'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/lab/LabViewModel.kt:221:26 Returns are prohibited for functions with an expression body. Use block body '{...}'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/lab/LabViewModel.kt:327:40 Unresolved reference 'DrugInteractionOutcome'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/lab/LabViewModel.kt:329:34 Unresolved reference 'drugA'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/lab/LabViewModel.kt:330:34 Unresolved reference 'drugB'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/lab/LabViewModel.kt:331:36 Unresolved reference 'forwardMatches'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/lab/LabViewModel.kt:332:37 Unresolved reference 'backwardMatches'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/lab/LabViewModel.kt:333:42 Unresolved reference 'forwardFailed'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/lab/LabViewModel.kt:334:43 Unresolved reference 'backwardFailed'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/lab/LabViewModel.kt:335:39 Unresolved reference 'noEvidenceFound'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:90:21 Cannot infer type for this parameter. Please specify it explicitly.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:90:21 Not enough information to infer type argument for 'T'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:90:21 Cannot infer type for this parameter. Please specify it explicitly.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:90:21 Not enough information to infer type argument for 'T'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:90:30 Cannot infer type for this parameter. Please specify it explicitly.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:90:32 Cannot infer type for this parameter. Please specify it explicitly.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:90:32 Not enough information to infer type argument for 'T'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:90:47 Unresolved reference 'CalculatorType'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:91:23 Cannot infer type for this parameter. Please specify it explicitly.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:91:23 Not enough information to infer type argument for 'T'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:91:23 Cannot infer type for this parameter. Please specify it explicitly.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:91:23 Not enough information to infer type argument for 'T'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:91:32 Cannot infer type for this parameter. Please specify it explicitly.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:91:34 Cannot infer type for this parameter. Please specify it explicitly.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:91:34 Not enough information to infer type argument for 'T'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:91:49 Unresolved reference 'CalculatorInput'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:207:40 Unresolved reference 'CalculatorType'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:209:41 Unresolved reference 'CalculatorInput'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:408:42 Unresolved reference 'OpenFdaLabel'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:448:15 Argument type mismatch: actual type is 'kotlin.collections.List<ERROR CLASS: Symbol not found for com.cura.medicalai.rag.OpenFdaLabel>', but 'kotlin.Int' was expected.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:449:33 Unresolved reference 'openfda'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:450:26 Unresolved reference 'openfda'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:452:34 Unresolved reference 'drug_interactions'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:453:23 Unresolved reference 'warnings'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:454:23 Unresolved reference 'boxed_warning'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:455:13 @Composable invocations can only happen from the context of a @Composable function
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:456:39 @Composable invocations can only happen from the context of a @Composable function
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:457:52 @Composable invocations can only happen from the context of a @Composable function
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:464:82 Argument type mismatch: actual type is 'kotlin.Int', but 'com.cura.medicalai.rag.model.OpenFdaLabel' was expected.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:470:36 Cannot infer type for this parameter. Please specify it explicitly.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:470:36 Not enough information to infer type argument for 'T'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:471:25 Cannot infer type for this parameter. Please specify it explicitly.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:471:25 Not enough information to infer type argument for 'B'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:471:25 Cannot infer type for this parameter. Please specify it explicitly.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:471:49 Unresolved reference 'indications_and_usage'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:472:25 Cannot infer type for this parameter. Please specify it explicitly.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:472:25 Not enough information to infer type argument for 'B'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:472:46 Unresolved reference 'dosage_and_administration'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:473:25 Cannot infer type for this parameter. Please specify it explicitly.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:473:25 Not enough information to infer type argument for 'B'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:473:50 Unresolved reference 'warnings'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:473:67 Unresolved reference 'boxed_warning'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:473:82 Overload resolution ambiguity between candidates:
-fun <T> Array<out T>.joinToString(separator: CharSequence = ..., prefix: CharSequence = ..., postfix: CharSequence = ..., limit: Int = ..., truncated: CharSequence = ..., transform: ((T) -> CharSequence)? = ...): String
-fun BooleanArray.joinToString(separator: CharSequence = ..., prefix: CharSequence = ..., postfix: CharSequence = ..., limit: Int = ..., truncated: CharSequence = ..., transform: ((Boolean) -> CharSequence)? = ...): String
-fun ByteArray.joinToString(separator: CharSequence = ..., prefix: CharSequence = ..., postfix: CharSequence = ..., limit: Int = ..., truncated: CharSequence = ..., transform: ((Byte) -> CharSequence)? = ...): String
-fun CharArray.joinToString(separator: CharSequence = ..., prefix: CharSequence = ..., postfix: CharSequence = ..., limit: Int = ..., truncated: CharSequence = ..., transform: ((Char) -> CharSequence)? = ...): String
-fun DoubleArray.joinToString(separator: CharSequence = ..., prefix: CharSequence = ..., postfix: CharSequence = ..., limit: Int = ..., truncated: CharSequence = ..., transform: ((Double) -> CharSequence)? = ...): String
-fun FloatArray.joinToString(separator: CharSequence = ..., prefix: CharSequence = ..., postfix: CharSequence = ..., limit: Int = ..., truncated: CharSequence = ..., transform: ((Float) -> CharSequence)? = ...): String
-fun IntArray.joinToString(separator: CharSequence = ..., prefix: CharSequence = ..., postfix: CharSequence = ..., limit: Int = ..., truncated: CharSequence = ..., transform: ((Int) -> CharSequence)? = ...): String
-fun LongArray.joinToString(separator: CharSequence = ..., prefix: CharSequence = ..., postfix: CharSequence = ..., limit: Int = ..., truncated: CharSequence = ..., transform: ((Long) -> CharSequence)? = ...): String
-fun ShortArray.joinToString(separator: CharSequence = ..., prefix: CharSequence = ..., postfix: CharSequence = ..., limit: Int = ..., truncated: CharSequence = ..., transform: ((Short) -> CharSequence)? = ...): String
-fun <T> Iterable<T>.joinToString(separator: CharSequence = ..., prefix: CharSequence = ..., postfix: CharSequence = ..., limit: Int = ..., truncated: CharSequence = ..., transform: ((T) -> CharSequence)? = ...): String
-fun <T> Sequence<T>.joinToString(separator: CharSequence = ..., prefix: CharSequence = ..., postfix: CharSequence = ..., limit: Int = ..., truncated: CharSequence = ..., transform: ((T) -> CharSequence)? = ...): String
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:474:25 Cannot infer type for this parameter. Please specify it explicitly.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:474:25 Not enough information to infer type argument for 'B'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:474:49 Unresolved reference 'drug_interactions'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:476:30 Cannot infer type for this parameter. Please specify it explicitly.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:476:30 Not enough information to infer type argument for 'T'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:476:40 Cannot infer type for this parameter. Please specify it explicitly.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:476:40 Function 'component1()' is ambiguous for this expression: 
-fun <T> Array<out T>.component1(): T
-fun BooleanArray.component1(): Boolean
-fun ByteArray.component1(): Byte
-fun CharArray.component1(): Char
-fun DoubleArray.component1(): Double
-fun FloatArray.component1(): Float
-fun IntArray.component1(): Int
-fun LongArray.component1(): Long
-fun ShortArray.component1(): Short
-fun <T> List<T>.component1(): T
-fun <K, V> Map.Entry<K, V>.component1(): K
-fun UByteArray.component1(): UByte
-fun UIntArray.component1(): UInt
-fun ULongArray.component1(): ULong
-fun UShortArray.component1(): UShort.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:476:40 Function 'component2()' is ambiguous for this expression: 
-fun <T> Array<out T>.component2(): T
-fun BooleanArray.component2(): Boolean
-fun ByteArray.component2(): Byte
-fun CharArray.component2(): Char
-fun DoubleArray.component2(): Double
-fun FloatArray.component2(): Float
-fun IntArray.component2(): Int
-fun LongArray.component2(): Long
-fun ShortArray.component2(): Short
-fun <T> List<T>.component2(): T
-fun <K, V> Map.Entry<K, V>.component2(): V
-fun UByteArray.component2(): UByte
-fun UIntArray.component2(): UInt
-fun ULongArray.component2(): ULong
-fun UShortArray.component2(): UShort.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:479:56 Overload resolution ambiguity between candidates:
-fun <T> Array<out T>.take(n: Int): List<T>
-fun BooleanArray.take(n: Int): List<Boolean>
-fun ByteArray.take(n: Int): List<Byte>
-fun CharArray.take(n: Int): List<Char>
-fun DoubleArray.take(n: Int): List<Double>
-fun FloatArray.take(n: Int): List<Float>
-fun IntArray.take(n: Int): List<Int>
-fun LongArray.take(n: Int): List<Long>
-fun ShortArray.take(n: Int): List<Short>
-fun <T> Iterable<T>.take(n: Int): List<T>
-fun UByteArray.take(n: Int): List<UByte>
-fun UIntArray.take(n: Int): List<UInt>
-fun ULongArray.take(n: Int): List<ULong>
-fun UShortArray.take(n: Int): List<UShort>
-fun <T> Sequence<T>.take(n: Int): Sequence<T>
-fun CharSequence.take(n: Int): CharSequence
-fun String.take(n: Int): String
+Fetching distribution.
+Downloading https://services.gradle.org/distributions/gradle-8.10.2-bin.zip
+.............10%.............20%.............30%.............40%.............50%.............60%.............70%.............80%.............90%.............100%
+
+Welcome to Gradle 8.10.2!
+
+Here are the highlights of this release:
+ - Support for Java 23
+ - Faster configuration cache
+ - Better configuration cache reports
+
+For more details see https://docs.gradle.org/8.10.2/release-notes.html
+
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.10.2/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:generateDebugResValues
+> Task :app:checkDebugAarMetadata
+> Task :app:mapDebugSourceSetPaths
+> Task :app:generateDebugResources
+> Task :app:packageDebugResources
+> Task :app:mergeDebugResources
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+> Task :app:parseDebugLocalResources
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :app:javaPreCompileDebug
+> Task :app:mergeDebugShaders
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets
+> Task :app:processDebugManifestForPackage
+> Task :app:compressDebugAssets
+> Task :app:desugarDebugFileDependencies
+> Task :app:processDebugResources
+> Task :app:checkDebugDuplicateClasses
+> Task :app:kspDebugKotlin
+> Task :app:mergeExtDexDebug
+> Task :app:mergeDebugJniLibFolders
+> Task :app:mergeLibDexDebug
+> Task :app:mergeDebugNativeLibs
+> Task :app:validateSigningDebug
+> Task :app:writeDebugAppMetadata
+
+> Task :app:stripDebugDebugSymbols
+Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so, libimage_processing_util_jni.so, libsurface_util_jni.so.
+
+> Task :app:writeDebugSigningConfigVersions
+
+> Task :app:compileDebugKotlin
+e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/data/repo/LibraryRepository.kt:129:26 Argument type mismatch: actual type is 'kotlin.String', but 'kotlin.String' was expected.
+e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/data/repo/LibraryRepository.kt:130:32 Argument type mismatch: actual type is 'C', but 'kotlin.String' was expected.
+e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/data/repo/LibraryRepository.kt:130:41 Unresolved reference 'orEmpty'.
+e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/data/repo/LibraryRepository.kt:130:51 Cannot infer type for this parameter. Please specify it explicitly.
+e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/data/repo/LibraryRepository.kt:130:59 Unresolved reference 'orEmpty'.
+e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/data/repo/LibraryRepository.kt:130:77 Unresolved reference 'orEmpty'.
+e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/data/repo/LibraryRepository.kt:131:30 Argument type mismatch: actual type is 'C', but 'kotlin.String' was expected.
+e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/data/repo/LibraryRepository.kt:131:39 Unresolved reference 'orEmpty'.
+e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/data/repo/LibraryRepository.kt:131:49 Cannot infer type for this parameter. Please specify it explicitly.
+e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/data/repo/LibraryRepository.kt:131:57 Unresolved reference 'orEmpty'.
+e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/data/repo/LibraryRepository.kt:131:73 Unresolved reference 'orEmpty'.
+e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/data/repo/LibraryRepository.kt:132:33 Argument type mismatch: actual type is 'C', but 'kotlin.String' was expected.
+e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/data/repo/LibraryRepository.kt:132:44 Unresolved reference 'orEmpty'.
+e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/data/repo/LibraryRepository.kt:132:54 Cannot infer type for this parameter. Please specify it explicitly.
+e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/data/repo/LibraryRepository.kt:132:62 Unresolved reference 'orEmpty'.
+e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/data/repo/LibraryRepository.kt:132:81 Unresolved reference 'orEmpty'.
+e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/data/repo/LibraryRepository.kt:133:27 Argument type mismatch: actual type is 'kotlin.Int', but 'kotlin.Int' was expected.
+e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/data/repo/LibraryRepository.kt:134:29 Argument type mismatch: actual type is 'kotlin.Long', but 'kotlin.Long' was expected.
+e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/data/repo/LibraryRepository.kt:135:33 Argument type mismatch: actual type is 'kotlin.Long', but 'kotlin.Long' was expected.
+e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/data/repo/LibraryRepository.kt:178:41 Unresolved reference 'orEmpty'.
+e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/data/repo/LibraryRepository.kt:183:67 Cannot infer type for this parameter. Please specify it explicitly.
+e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/data/repo/LibraryRepository.kt:183:82 Argument type mismatch: actual type is 'kotlin.collections.List<kotlin.String>', but 'kotlinx.serialization.SerializationStrategy<T>' was expected.
+e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/data/repo/LibraryRepository.kt:183:82 No value passed for parameter 'value'.
+e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/data/repo/LibraryRepository.kt:185:46 Unresolved reference 'orEmpty'.
+e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/data/repo/LibraryRepository.kt:186:44 Unresolved reference 'orEmpty'.
 e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:710:31 Unresolved reference 'mcqs'.
 e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:710:51 Unresolved reference 'it'.
 e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:710:73 Overload resolution ambiguity between candidates:
@@ -199,95 +90,16 @@ fun <T> Collection<T>.plus(element: T): List<T>
 fun <T> Iterable<T>.plus(element: T): List<T>
 fun <T> Set<T>.plus(element: T): Set<T>
 fun <T> Sequence<T>.plus(element: T): Sequence<T>
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:813:11 Unresolved reference 'CalculatorType'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:814:20 Unresolved reference 'CalculatorType'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:815:12 Unresolved reference 'CalculatorInput'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:816:21 Unresolved reference 'CalculatorInput'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:820:17 Unresolved reference 'CalculatorType'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:834:31 Overload resolution ambiguity between candidates:
-fun <T> Iterable<T>.forEach(action: (T) -> Unit): Unit
-fun <K, V> Map<out K, V>.forEach(action: (Map.Entry<K, V>) -> Unit): Unit
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:834:41 Cannot infer type for this parameter. Please specify it explicitly.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:835:21 @Composable invocations can only happen from the context of a @Composable function
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:838:42 Unresolved reference 'arabicName'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:843:31 Overload resolution ambiguity between candidates:
-fun <T> Iterable<T>.forEach(action: (T) -> Unit): Unit
-fun <K, V> Map<out K, V>.forEach(action: (Map.Entry<K, V>) -> Unit): Unit
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:843:41 Cannot infer type for this parameter. Please specify it explicitly.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:844:21 @Composable invocations can only happen from the context of a @Composable function
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:847:42 Unresolved reference 'arabicName'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:854:38 Unresolved reference 'arabicName'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:856:21 Unresolved reference 'CalculatorType'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:857:57 Unresolved reference 'heightCm'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:857:89 Unresolved reference 'copy'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:858:58 Unresolved reference 'weightKg'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:858:90 Unresolved reference 'copy'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:861:21 Unresolved reference 'CalculatorType'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:862:58 Unresolved reference 'age'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:862:85 Unresolved reference 'copy'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:863:66 Unresolved reference 'creatinine'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:863:100 Unresolved reference 'copy'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:868:49 Unresolved reference 'female'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:869:73 Unresolved reference 'copy'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:874:21 Unresolved reference 'CalculatorType'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:875:49 Unresolved reference 'sodium'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:875:79 Unresolved reference 'copy'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:876:49 Unresolved reference 'chloride'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:876:81 Unresolved reference 'copy'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:877:51 Unresolved reference 'bicarbonate'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:877:86 Unresolved reference 'copy'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:878:73 Unresolved reference 'albumin'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:879:49 Unresolved reference 'copy'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:883:21 Unresolved reference 'CalculatorType'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:884:71 Unresolved reference 'calcium'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:885:49 Unresolved reference 'copy'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:887:63 Unresolved reference 'albumin'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:887:94 Unresolved reference 'copy'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:890:21 Unresolved reference 'CalculatorType'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:891:62 Unresolved reference 'systolic'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:891:94 Unresolved reference 'copy'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:892:62 Unresolved reference 'diastolic'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:892:95 Unresolved reference 'copy'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:895:21 Unresolved reference 'CalculatorType'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:896:70 Unresolved reference 'gcsEye'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:896:100 Unresolved reference 'copy'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:897:70 Unresolved reference 'gcsVerbal'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:897:103 Unresolved reference 'copy'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:898:70 Unresolved reference 'gcsMotor'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:898:102 Unresolved reference 'copy'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:901:21 Unresolved reference 'CalculatorType'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:902:67 Unresolved reference 'wellsDvt'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:903:49 Unresolved reference 'copy'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:905:67 Unresolved reference 'wellsPe'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:906:49 Unresolved reference 'copy'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:908:67 Unresolved reference 'wellsHr'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:909:49 Unresolved reference 'copy'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:911:67 Unresolved reference 'wellsHypotension'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:912:49 Unresolved reference 'copy'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:914:69 Unresolved reference 'wellsCancer'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:915:49 Unresolved reference 'copy'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:917:62 Unresolved reference 'wellsTreatment'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:918:49 Unresolved reference 'copy'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:920:72 Unresolved reference 'wellsAlt'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:921:49 Unresolved reference 'copy'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:928:30 'when' expression must be exhaustive. Add an 'else' branch.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:929:21 Unresolved reference 'CalculatorType'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:930:21 Unresolved reference 'CalculatorType'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:931:21 Unresolved reference 'CalculatorType'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:932:21 Unresolved reference 'CalculatorType'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:933:21 Unresolved reference 'CalculatorType'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:934:21 Unresolved reference 'CalculatorType'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:935:21 Unresolved reference 'CalculatorType'.
+e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:896:64 Argument type mismatch: actual type is 'kotlin.Int', but 'kotlin.Double' was expected.
+e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:896:114 Argument type mismatch: actual type is 'kotlin.Double', but 'kotlin.Int' was expected.
+e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:897:64 Argument type mismatch: actual type is 'kotlin.Int', but 'kotlin.Double' was expected.
+e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:897:120 Argument type mismatch: actual type is 'kotlin.Double', but 'kotlin.Int' was expected.
+e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:898:64 Argument type mismatch: actual type is 'kotlin.Int', but 'kotlin.Double' was expected.
+e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:898:118 Argument type mismatch: actual type is 'kotlin.Double', but 'kotlin.Int' was expected.
 e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:956:21 Unresolved reference 'OutlinedButton'.
 e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryAndToolsScreen.kt:967:25 @Composable invocations can only happen from the context of a @Composable function
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryViewModel.kt:11:31 Unresolved reference 'OpenFdaLabel'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryViewModel.kt:72:53 Unresolved reference 'OpenFdaLabel'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryViewModel.kt:72:68 Cannot infer type for this parameter. Please specify it explicitly.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryViewModel.kt:72:68 Argument type mismatch: actual type is 'kotlin.collections.List<T>', but 'kotlin.collections.List<ERROR CLASS: Symbol not found for OpenFdaLabel>' was expected.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryViewModel.kt:73:36 Unresolved reference 'OpenFdaLabel'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryViewModel.kt:213:37 Cannot infer type for this parameter. Please specify it explicitly.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/library/LibraryViewModel.kt:213:37 Not enough information to infer type argument for 'T'.
-e: file:///home/runner/work/CuraAi/CuraAi/app/src/main/java/com/cura/medicalai/ui/settings/SettingsScreen.kt:149:80 Unresolved reference 'it'.
+
+> Task :app:compileDebugKotlin FAILED
 
 FAILURE: Build failed with an exception.
 
@@ -496,5 +308,5 @@ Caused by: org.jetbrains.kotlin.gradle.tasks.CompilationErrorException: Compilat
 	... 2 more
 
 
-BUILD FAILED in 2m 41s
+BUILD FAILED in 2m 31s
 29 actionable tasks: 29 executed
