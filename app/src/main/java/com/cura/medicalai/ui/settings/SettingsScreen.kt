@@ -146,7 +146,7 @@ fun SettingsScreen(viewModel: SettingsViewModel) {
                         openrouterKey = openrouterKey, onOpenrouterKey = { openrouterKey = it },
                         qdrantUrl = qdrantUrl, onQdrantUrl = { qdrantUrl = it },
                         qdrantKey = qdrantKey, onQdrantKey = { qdrantKey = it },
-                        showGemini = showGemini, onToggleShow = { showGemini = it },
+                        showGemini = showGemini, onToggleShow = { showGemini = !showGemini },
                         geminiMasked = geminiMasked,
                         groqMasked = groqMasked,
                         openrouterMasked = openrouterMasked,

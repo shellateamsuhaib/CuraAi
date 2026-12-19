@@ -11,7 +11,7 @@ import com.cura.medicalai.ai.MultimodalPart
 import com.cura.medicalai.core.CuraLog
 import com.cura.medicalai.data.db.InteractionCheckEntity
 import com.cura.medicalai.data.db.LabResultEntity
-import com.cura.medicalai.rag.DrugInteractionOutcome
+import com.cura.medicalai.rag.model.DrugInteractionOutcome
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -175,7 +175,8 @@ class LabViewModel(private val graph: CuraGraph) : ViewModel() {
      * Parses the strict JSON the analyzer mode must return; falls back to the
      * raw answer (still shown, never discarded).
      */
-    fun parseReport(answer: String, rawText: String): LabReport? = try {
+    fun parseReport(answer: String, rawText: String): LabReport? {
+        return try {
         val json = JSONObject(extractJson(answer))
         val type = json.optString("report_type", "lab").lowercase()
         val title = json.optString("title").ifBlank { "تقرير مختبر" }
@@ -218,22 +219,25 @@ class LabViewModel(private val graph: CuraGraph) : ViewModel() {
 
         val hasContent = tests.isNotEmpty() || drugs.isNotEmpty() ||
             findings.isNotBlank() || impression.isNotBlank() || summary.isNotBlank()
-        if (!hasContent) return null
-
-        LabReport(
-            reportType = if (tests.isNotEmpty()) "lab" else if (drugs.isNotEmpty()) "rx"
-            else if (findings.isNotBlank() || impression.isNotBlank()) "imaging" else type,
-            title = title,
-            tests = tests,
-            drugs = drugs,
-            examType = imagingType,
-            findings = findings,
-            impression = impression,
-            summary = summary,
-            rawText = rawText,
-        )
-    } catch (e: Exception) {
-        null
+        if (!hasContent) {
+            null
+        } else {
+            LabReport(
+                reportType = if (tests.isNotEmpty()) "lab" else if (drugs.isNotEmpty()) "rx"
+                else if (findings.isNotBlank() || impression.isNotBlank()) "imaging" else type,
+                title = title,
+                tests = tests,
+                drugs = drugs,
+                examType = imagingType,
+                findings = findings,
+                impression = impression,
+                summary = summary,
+                rawText = rawText,
+            )
+        }
+        } catch (e: Exception) {
+            null
+        }
     }
 
     private fun extractJson(raw: String): String {

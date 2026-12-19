@@ -405,7 +405,7 @@ private fun DrugsTab(
     drug: String,
     onDrugChange: (String) -> Unit,
     onSearch: () -> Unit,
-    results: List<com.cura.medicalai.rag.OpenFdaLabel>,
+    results: List<com.cura.medicalai.rag.model.OpenFdaLabel>,
     busy: Boolean,
     status: String?,
     onDiscuss: (String) -> Unit,

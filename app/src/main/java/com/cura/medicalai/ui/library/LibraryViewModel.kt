@@ -8,7 +8,7 @@ import com.cura.medicalai.data.db.FlashcardEntity
 import com.cura.medicalai.data.db.McqEntity
 import com.cura.medicalai.data.repo.Citation
 import com.cura.medicalai.rag.OpenFdaClient
-import com.cura.medicalai.rag.OpenFdaLabel
+import com.cura.medicalai.rag.model.OpenFdaLabel
 import com.cura.medicalai.rag.PubmedClient
 import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.flow.MutableStateFlow

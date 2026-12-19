@@ -10,44 +10,44 @@ import kotlin.math.roundToInt
  * Corrected Calcium, MAP, GCS and Wells score. Every result can be sent to
  * the chat via [Calculators.toChatLine].
  */
+enum class CalculatorType(val arabicName: String) {
+    BMI("BMI"),
+    EGFR("eGFR"),
+    ANION_GAP("الفجوة الأيونية"),
+    CORRECTED_CA("الكالسيوم المصحح"),
+    MAP("متوسط ضغط الدم"),
+    GCS("غلاسكو"),
+    WELLS("وِلز"),
+}
+
+data class CalculatorInput(
+    val heightCm: Double = 0.0,
+    val weightKg: Double = 0.0,
+    val age: Double = 0.0,
+    val female: Boolean = false,
+    val creatinine: Double = 0.0,
+    val sodium: Double = 0.0,
+    val chloride: Double = 0.0,
+    val bicarbonate: Double = 0.0,
+    val albumin: Double = 3.5,
+    val calcium: Double = 0.0,
+    val systolic: Double = 0.0,
+    val diastolic: Double = 0.0,
+    val gcsEye: Int = 4,
+    val gcsVerbal: Int = 5,
+    val gcsMotor: Int = 6,
+    val wellsDvt: Int = 0,
+    val wellsPe: Int = 0,
+    val wellsHr: Int = 0,
+    val wellsHypotension: Int = 0,
+    val wellsCancer: Int = 0,
+    val wellsTreatment: Int = 0,
+    val wellsAlt: Int = 0,
+)
+
 object Calculators {
 
-    enum class CalculatorType(val arabicName: String) {
-        BMI("BMI"),
-        EGFR("eGFR"),
-        ANION_GAP("الفجوة الأيونية"),
-        CORRECTED_CA("الكالسيوم المصحح"),
-        MAP("متوسط ضغط الدم"),
-        GCS("غلاسكو"),
-        WELLS("وِلز"),
-    }
-
-    data class CalculatorInput(
-        val heightCm: Double = 0.0,
-        val weightKg: Double = 0.0,
-        val age: Double = 0.0,
-        val female: Boolean = false,
-        val creatinine: Double = 0.0,
-        val sodium: Double = 0.0,
-        val chloride: Double = 0.0,
-        val bicarbonate: Double = 0.0,
-        val albumin: Double = 3.5,
-        val calcium: Double = 0.0,
-        val systolic: Double = 0.0,
-        val diastolic: Double = 0.0,
-        val gcsEye: Int = 4,
-        val gcsVerbal: Int = 5,
-        val gcsMotor: Int = 6,
-        val wellsDvt: Int = 0,
-        val wellsPe: Int = 0,
-        val wellsHr: Int = 0,
-        val wellsHypotension: Int = 0,
-        val wellsCancer: Int = 0,
-        val wellsTreatment: Int = 0,
-        val wellsAlt: Int = 0,
-    )
-
-    /** Rendered calculator output — [text] is the single display string. */
+        /** Rendered calculator output — [text] is the single display string. */
     data class Result(val text: String)
 
     // ------------------------------------------------------------------

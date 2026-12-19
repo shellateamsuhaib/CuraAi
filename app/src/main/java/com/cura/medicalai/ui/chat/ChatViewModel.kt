@@ -13,7 +13,7 @@ import com.cura.medicalai.core.CuraLog
 import com.cura.medicalai.data.repo.AttachmentMeta
 import com.cura.medicalai.data.repo.Citation
 import com.cura.medicalai.media.MedicalTerm
-import com.cura.medicalai.rag.RetrievedPassage
+import com.cura.medicalai.rag.model.RetrievedPassage
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.async
@@ -341,8 +341,12 @@ class ChatViewModel(private val graph: CuraGraph) : ViewModel() {
             }
         }
         val openFdaDeferred = async {
-            if (graph.prefs.openFdaEnabled) extractDrugPair(question)?.let { (a, b) ->
-                graph.openFdaClient.checkInteraction(a, b)
+            if (graph.prefs.openFdaEnabled) {
+                extractDrugPair(question)?.let { (a, b) ->
+                    graph.openFdaClient.checkInteraction(a, b)
+                }
+            } else {
+                null
             }
         }
 
@@ -477,7 +481,7 @@ class ChatViewModel(private val graph: CuraGraph) : ViewModel() {
             val book = match.groupValues[1].trim()
             val page = match.groupValues[2].toIntOrNull() ?: -1
             book to page
-        }.distinct()
+        }.distinct().toList()
 
         return found.map { (book, page) ->
             val passage = passages.firstOrNull {
