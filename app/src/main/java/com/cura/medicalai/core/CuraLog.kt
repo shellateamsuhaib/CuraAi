@@ -15,7 +15,7 @@ object CuraLog {
     private const val TAG = "Cura"
 
     fun d(event: String, detail: String? = null) {
-        if (Log.isLoggable(Log.DEBUG)) Log.d(TAG, sanitize(event, detail))
+        if (Log.isLoggable(TAG, Log.DEBUG)) Log.d(TAG, sanitize(event, detail))
     }
 
     fun i(event: String, detail: String? = null) {
